@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Virtual Drum Kit</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main>
+        <h1>JS Virtual Drum Kit</h1>
+
+        <section id="soundboard">
+            <ul class="keys">
+                <li data-key="a" class="key">
+                    <kbd>A</kbd>
+                    <span class="sound">WIND</span>
+                </li>
+
+                <li data-key="s" class="key">
+                    <kbd>S</kbd>
+                    <span class="sound">Explostion</span>
+                </li>
+
+                <li data-key="d" class="key">  
+                    <kbd>D</kbd>
+                    <span class="sound">KICK</span>
+                </li>
+
+                <li data-key="f" class="key">
+                    <kbd>F</kbd>
+                    <span class="sound">SNARE</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <audio data-key="a" src="sounds/desertWind.mp3"></audio>
+    <audio data-key="s" src="sounds/bigExplosion.mp3"></audio>
+    <audio data-key="d" src="sounds/kickDrum.mp3"></audio>
+    <audio data-key="f" src="sounds/snareDrum.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
